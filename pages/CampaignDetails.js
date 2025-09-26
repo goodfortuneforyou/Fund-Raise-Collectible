@@ -5,6 +5,7 @@ import { calculateBarPercentage, daysLeft } from "../utils";
 import { useTasks } from "../components/AppContext";
 
 const CampaignDetails = () => {
+
   const router = useRouter();
   const state = router.query;
   // const navigate = useNavigate();
